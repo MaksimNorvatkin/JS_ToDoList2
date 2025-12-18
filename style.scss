@@ -1,0 +1,23 @@
+.item {
+    display: flex;
+    justify-content: space-between;
+}
+
+* {
+    user-select: none;
+}
+
+.removeBtn,
+.isDone {
+    &:hover {
+        cursor: pointer;
+    }
+}
+
+i {
+    margin-left: 15px;
+}
+
+.done {
+    background-color: green;
+}
